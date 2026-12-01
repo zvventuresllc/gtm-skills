@@ -7,6 +7,7 @@ GTM system skills for Claude, packaged as a plugin marketplace.
 | Plugin | Skills | Requires |
 |---|---|---|
 | `hivekind` | `meeting-sweep-to-hivekind`: sweeps yesterday's and today's Granola or Gemini (Google Meet) notes (safe to schedule, e.g. 6 am, 12 noon and 6 pm) into Hivekind contacts, accounts, debrief notes and tasks | Hivekind connector, plus Granola or Google Drive and Google Calendar |
+| | `proposal-sweep-to-hivekind`: finds proposals sent in the last few days (Gmail subjects or PDF names, and Drive docs shared outside your domain), matches them to accounts by email domain, moves them to `proposal_sent` with a note, and lists unmatched proposals; cc the founder on proposals so they're seen | Hivekind connector, plus Gmail and/or Google Drive |
 | | `founder-daily-brief`: one morning list of replies waiting, unconverted action items, overdue tasks, stage changes and new signals; offers to turn action items into tasks | Hivekind connector |
 | | `meeting-prep-brief`: brief before a call with account history, buying group, ICP score, signals and intro paths | Hivekind connector; Google Calendar or Granola optional |
 | | `warm-intro-finder`: ranks a target list by who on the team can introduce you; optionally creates intro-request tasks | Hivekind connector with LinkedIn synced |
@@ -37,7 +38,7 @@ Connect Granola, or Google Drive and Google Calendar for Gemini notes, the same 
 
 Ask Claude to "sweep today's meetings into Hivekind". The skill reads your identity from Hivekind, treats your email domain as internal, and uses whichever notetaker is connected. Meetings marked "Private - Skip" are always skipped. It never deletes, merges, sends email or starts campaigns.
 
-Other prompts: "give me my daily brief", "prep me for my call with <company>", "find warm intros to accounts tagged <tag>", "follow up on <event>", "set up an outbound campaign for A-grade accounts". No skill deletes or merges records, and nothing reaches a prospect (replies, sends, campaign starts) without your confirmation in the chat.
+Other prompts: "sweep proposals into Hivekind", "give me my daily brief", "prep me for my call with <company>", "find warm intros to accounts tagged <tag>", "follow up on <event>", "set up an outbound campaign for A-grade accounts". No skill deletes or merges records, and nothing reaches a prospect (replies, sends, campaign starts) without your confirmation in the chat.
 
 ## Repository layout
 

@@ -12,8 +12,8 @@
     {
       "name": "hivekind",
       "source": "./plugins/hivekind",
-      "description": "Skills for Hivekind users: meeting sweeps, daily briefs, meeting prep, warm intros, event follow-up and outbound campaign setup.",
-      "version": "0.3.1",
+      "description": "Skills for Hivekind users: meeting and proposal sweeps, daily briefs, meeting prep, warm intros, event follow-up and outbound campaign setup.",
+      "version": "0.4.0",
       "category": "sales",
       "keywords": [
         "hivekind",
@@ -22,6 +22,7 @@
         "granola",
         "gemini",
         "meetings",
+        "proposals",
         "events",
         "outbound",
         "warm-intros"
