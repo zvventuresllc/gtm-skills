@@ -7,7 +7,7 @@ GTM system skills for Claude, packaged as a plugin marketplace.
 | Plugin | Skills | Requires |
 |---|---|---|
 | `hivekind` | `meeting-sweep-to-hivekind`: sweeps yesterday's and today's Granola or Gemini (Google Meet) notes (safe to schedule, e.g. 6 am, 12 noon and 6 pm) into Hivekind contacts, accounts, debrief notes and tasks | Hivekind connector, plus Granola or Google Drive and Google Calendar |
-| | `proposal-sweep-to-hivekind`: finds proposals sent in the last few days (Gmail subjects or PDF names, and Drive docs shared outside your domain), matches them to accounts by email domain, moves them to `proposal_sent` with a note, and lists unmatched proposals; cc the founder on proposals so they're seen | Hivekind connector, plus Gmail and/or Google Drive |
+| | `proposal-sweep-to-hivekind`: finds proposals sent in the last few days (Gmail subjects or PDF names, and Drive docs shared outside your domain), matches them to accounts by email domain (falling back to the recipient's contact record), moves them to `proposal_sent` with a note, and lists unmatched proposals; cc the founder on proposals so they're seen | Hivekind connector, plus Gmail and/or Google Drive |
 | | `founder-daily-brief`: one morning list of replies waiting, unconverted action items, overdue tasks, stage changes and new signals; offers to turn action items into tasks | Hivekind connector |
 | | `meeting-prep-brief`: brief before a call with account history, buying group, ICP score, signals and intro paths | Hivekind connector; Google Calendar or Granola optional |
 | | `warm-intro-finder`: ranks a target list by who on the team can introduce you; optionally creates intro-request tasks | Hivekind connector with LinkedIn synced |
