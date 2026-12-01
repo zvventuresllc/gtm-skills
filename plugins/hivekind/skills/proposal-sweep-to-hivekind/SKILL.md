@@ -27,7 +27,7 @@ Defaults, overridable in the request or the scheduled task prompt (e.g. "lookbac
    - If only one is connected, sweep that one and name the missing connector in the report. If neither is connected, tell the user which connectors to add and stop.
 4. Load Hivekind domains: mcp__Hivekind__domain_accounts_v2 (search, notes) and mcp__Hivekind__domain_data_quality_v2 (account updates).
 5. Hivekind is V2 domain discovery. For each operation: call the domain with params={action:"discover",query:"<task>"}, then params={action:"describe",operation:"<exact .v2 ID>"} and read its schema, prerequisites and effects, then params={action:"invoke",operation:"<ID>",arguments:{...},operation_id:"<new UUID>"}. Reuse a UUID only to retry the same write. Never guess IDs or pass workspace_id/user_id.
-6. Operations you will need: accounts.search.v2 and notes list/create (accounts domain), accounts.update.v2 (data_quality domain).
+6. Operations you will need: accounts.search.v2, contacts.search.v2, accounts.get.v2 and notes list/create (accounts domain), accounts.update.v2 (data_quality domain).
 
 ## Step 1 - Find proposals
 
@@ -52,8 +52,9 @@ Both sources:
 
 - For each external recipient domain, call accounts.search.v2 with query=<domain> and match_mode="exact". Exact mode matches the whole name or the whole domain, so a single hit on domain is the match.
 - If the domain is a subdomain (e.g. mail.company.com), retry with the registrable domain (company.com).
+- If the domain search still finds nothing, fall back to the recipient's email: call contacts.search.v2 with query=<recipient email>. If a contact's email matches exactly, use its account_id and read the account's current stage with accounts.get.v2. Account search can miss accounts that do have the domain set, so do not skip this step.
 - Free-mail recipients (gmail, outlook, yahoo, icloud, etc.) cannot be matched by domain: list them as unmatched with the recipient's name and email.
-- No hit = unmatched. Never create accounts. Never match on a fuzzy name; list it as unmatched and mention a possible name match if one is obvious.
+- No hit on domain or contact email = unmatched. Never create accounts. Never match on a fuzzy name; list it as unmatched and mention a possible name match if one is obvious.
 - If one proposal went to several external domains, treat each matched account separately.
 
 ## Step 3 - Stage and note
