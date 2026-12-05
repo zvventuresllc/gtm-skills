@@ -24,7 +24,26 @@
       ],
       "goal": "Ten meetings and a point of view, then 3 paid design partners by day 90"
     },
-    { "id": "stage-1-10m", "status": "planned", "annual_revenue_usd": { "min": 1000000, "max": 10000000 } },
+    {
+      "id": "stage-1-10m-enterprise",
+      "file": "stage-1-10m-enterprise.md",
+      "status": "available",
+      "stage": "1-10",
+      "annual_revenue_usd": { "min": 1000000, "max": 10000000 },
+      "segment": "enterprise",
+      "business_model": "b2b",
+      "motion": "founder-led to first sales hires",
+      "optional_integrations": ["hubspot"],
+      "qualifications": [
+        "B2B company selling to enterprise, one segment only",
+        "Product-market fit with a first customer base, about $1M to $10M annual revenue",
+        "Founder still closes most deals, stays on weekly customer calls and approves every send",
+        "Hivekind workspace with MCP v2 access",
+        "External CRM optional; if HubSpot, founder can authorise the Hivekind HubSpot connector",
+        "Founder can supply closed-won and closed-lost deals, opportunity sources and budget figures"
+      ],
+      "goal": "A written sales motion, one channel with a defensible cost per opportunity, and a decision on the first 1-2 AEs by day 90"
+    },
     { "id": "stage-10-50m", "status": "planned", "annual_revenue_usd": { "min": 10000000, "max": 50000000 } },
     { "id": "stage-50-100m", "status": "planned", "annual_revenue_usd": { "min": 50000000, "max": 100000000 } }
   ]
