@@ -40,12 +40,19 @@ Ask Claude to "sweep today's meetings into Hivekind". The skill reads your ident
 
 Other prompts: "sweep proposals into Hivekind", "give me my daily brief", "prep me for my call with <company>", "find warm intros to accounts tagged <tag>", "follow up on <event>", "set up an outbound campaign for A-grade accounts". No skill deletes or merges records, and nothing reaches a prospect (replies, sends, campaign starts) without your confirmation in the chat.
 
+## Agent operating prompts
+
+`agents/gtm-agent/` holds full operating prompts for a Hivekind GTM Agent, one per company stage and segment. They are meant for a personal agent (Claude Duet, Muse, Instinct, OpenClaw and similar) to pass to a sub-agent it spawns. They are separate from the plugin. See [`agents/gtm-agent/README.md`](agents/gtm-agent/README.md) for which prompt fits which company.
+
 ## Repository layout
 
 ```
 .claude-plugin/marketplace.json       marketplace catalog
 plugins/<plugin>/.claude-plugin/plugin.json
 plugins/<plugin>/skills/<skill>/SKILL.md
+agents/gtm-agent/README.md            stage table and qualifications
+agents/gtm-agent/index.json           machine-readable prompt index
+agents/gtm-agent/stage-<range>-<segment>.md
 ```
 
 ## Adding a skill

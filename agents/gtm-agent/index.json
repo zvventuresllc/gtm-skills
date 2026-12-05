@@ -1,0 +1,31 @@
+{
+  "name": "hivekind-gtm-agent",
+  "description": "Operating prompts for spawning a Hivekind GTM Agent, one per company stage and segment. Pass the chosen file to the sub-agent unedited.",
+  "requires": {
+    "mcp": "https://api-v2.hive-loop.com/mcp",
+    "hivekind_mcp_version": "v2"
+  },
+  "prompts": [
+    {
+      "id": "stage-0-1m-enterprise",
+      "file": "stage-0-1m-enterprise.md",
+      "status": "available",
+      "stage": "0-1",
+      "annual_revenue_usd": { "min": 0, "max": 1000000 },
+      "segment": "enterprise",
+      "business_model": "b2b",
+      "motion": "founder-led",
+      "qualifications": [
+        "B2B company selling to enterprise, one segment only",
+        "Pre product-market fit, up to about $1M annual revenue",
+        "Founder takes the meetings, debriefs the agent and approves every send",
+        "Hivekind workspace with MCP v2 access",
+        "Founder can supply best customers or closed-won deals, answer gating questions 1-5 and write the first email"
+      ],
+      "goal": "Ten meetings and a point of view, then 3 paid design partners by day 90"
+    },
+    { "id": "stage-1-10m", "status": "planned", "annual_revenue_usd": { "min": 1000000, "max": 10000000 } },
+    { "id": "stage-10-50m", "status": "planned", "annual_revenue_usd": { "min": 10000000, "max": 50000000 } },
+    { "id": "stage-50-100m", "status": "planned", "annual_revenue_usd": { "min": 50000000, "max": 100000000 } }
+  ]
+}
