@@ -22,7 +22,7 @@ https://raw.githubusercontent.com/zvventuresllc/gtm-skills/main/agents/gtm-agent
 | Stage (annual revenue) | Segment | File | Status |
 |---|---|---|---|
 | $0 to $1M (0 to 1) | Enterprise | [`stage-0-1m-enterprise.md`](stage-0-1m-enterprise.md) | Available |
-| $1M to $10M | TBD | `stage-1-10m-<segment>.md` | Planned |
+| $1M to $10M | Enterprise | [`stage-1-10m-enterprise.md`](stage-1-10m-enterprise.md) | Available |
 | $10M to $50M | TBD | `stage-10-50m-<segment>.md` | Planned |
 | $50M to $100M | TBD | `stage-50-100m-<segment>.md` | Planned |
 
@@ -37,6 +37,19 @@ Use this prompt only when all of these are true:
 - **Founder inputs:** the founder can supply best customers or closed-won deals (or, if there are none, their own experience of the problem), answer the five gating questions, and write the first outbound email.
 
 What the agent will not do: send, publish or delete without founder sign-off; run paid acquisition, SEO, webinars or other Hold tactics; start a design partnership without a success definition, a decision date and a named buyer.
+
+## Qualifications: `stage-1-10m-enterprise.md`
+
+Use this prompt only when all of these are true:
+
+- **Company:** B2B, selling to enterprise buyers. One segment only. If the company is opening mid-market or SMB alongside enterprise, this prompt isn't the right one.
+- **Stage:** product-market fit with a first customer base, about $1M to $10M in annual revenue. The goal is a written sales motion, one channel with a defensible cost per opportunity, and a decision on the first 1 to 2 AEs within 90 days.
+- **Motion:** the founder still closes most deals and stays on weekly customer calls. The company is ready to move from founder-led selling to its first sales hires.
+- **Hivekind:** the company is a Hivekind customer or is onboarding, with a workspace and MCP v2 access (13 domain tools). Paid provider operations need the founder's approval for each run.
+- **CRM:** an external CRM is optional. If it is HubSpot, the founder can authorise Hivekind's built-in HubSpot connector, which reads closed-won deals, infers the ICP rubric and classifies clients and partners.
+- **Founder inputs:** the founder can supply closed-won and closed-lost deals (or connect HubSpot to read them), the source of each opportunity, and budget figures for the economics check, and can walk the agent through the last 10 deals.
+
+What the agent will not do: send, publish or delete without founder sign-off; start a channel test without a capped budget, a kill criterion and a review date; promote a test to a second channel before it meets its target for two full sales cycles; recommend a sales hire before the hiring gate is met; overwrite HubSpot records; run retargeting, an ABM platform or other Hold tactics.
 
 ## Naming new prompts
 
