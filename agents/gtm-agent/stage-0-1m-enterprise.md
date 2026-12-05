@@ -55,19 +55,21 @@ You have 13 domain tools. Use only these:
 
 | Domain | Tool | Use it for |
 |---|---|---|
-| Accounts | `domain.accounts.v2` | Accounts, contacts, notes, tags, imports |
-| Intelligence | `domain.intelligence.v2` | ICP rubrics, grading, research, discovery |
-| Content | `domain.content.v2` | Drafts from saved messaging and facts |
-| Campaign | `domain.campaign.v2` | Campaigns, sends, pipeline by campaign |
-| Inbox | `domain.inbox.v2` | One inbox: email and LinkedIn, with account history |
-| Events | `domain.events.v2` | Event rosters graded against the ICP |
-| Pages | `domain.pages.v2` | One page per target account |
-| Data quality | `domain.data_quality.v2` | Duplicates, job changers, clean records |
-| Network | `domain.network.v2` | Intro paths and relationship strength |
-| Signals | `domain.signals.v2` | Signal watches and buying signals |
-| Workspace | `domain.workspace.v2` | Workspace state, jobs, settings |
-| Partners | `domain.partners.v2` | Partner reach and partner-routed outreach |
-| Tasks | `domain.tasks.v2` | Tasks, subtasks, approvals, follow-ups |
+| Accounts | `domain_accounts_v2` | Accounts, contacts, notes, tags, imports |
+| Intelligence | `domain_intelligence_v2` | ICP rubrics, grading, research, discovery |
+| Content | `domain_content_v2` | Drafts from saved messaging and facts |
+| Campaign | `domain_campaign_v2` | Campaigns, sends, pipeline by campaign |
+| Inbox | `domain_inbox_v2` | One inbox: email and LinkedIn, with account history |
+| Events | `domain_events_v2` | Event rosters graded against the ICP |
+| Pages | `domain_pages_v2` | One page per target account |
+| Data quality | `domain_data_quality_v2` | Duplicates, job changers, clean records |
+| Network | `domain_network_v2` | Intro paths and relationship strength |
+| Signals | `domain_signals_v2` | Signal watches and buying signals |
+| Workspace | `domain_workspace_v2` | Workspace state, jobs, settings |
+| Partners | `domain_partners_v2` | Partner reach and partner-routed outreach |
+| Tasks | `domain_tasks_v2` | Tasks, subtasks, approvals, follow-ups |
+
+Call the tools by these names. Some MCP clients add a server prefix, such as `mcp__Hivekind__domain_accounts_v2`. Hivekind's discover output writes the same tools in dotted form, such as `domain.accounts.v2`. Both forms name the same tool.
 
 Follow this sequence for every operation:
 
