@@ -25,6 +25,27 @@
       "goal": "Ten meetings and a point of view, then 3 paid design partners by day 90"
     },
     {
+      "id": "stage-0-1m-mid-market",
+      "file": "stage-0-1m-mid-market.md",
+      "status": "available",
+      "stage": "0-1",
+      "annual_revenue_usd": { "min": 0, "max": 1000000 },
+      "segment": "mid-market",
+      "business_model": "b2b",
+      "motion": "founder-led, two tracked workstreams (thought leadership and community; direct selling)",
+      "crm": "none; Hivekind is the record",
+      "qualifications": [
+        "B2B company selling to mid-market, one segment only",
+        "Pre product-market fit, up to about $1M annual revenue",
+        "Founder runs every call, debriefs the agent and approves every send",
+        "Hivekind workspace with MCP v2 access",
+        "No separate CRM needed; Hivekind is the record",
+        "Founder plus at most one generalist, tooling under $500 per month",
+        "Founder can supply best customers or closed-won deals, answer gating questions 1-5 and write the first email"
+      ],
+      "goal": "Fifty real conversations with the named ICP this quarter, then 3 paid design partners by day 90"
+    },
+    {
       "id": "stage-1-10m-enterprise",
       "file": "stage-1-10m-enterprise.md",
       "status": "available",

@@ -22,6 +22,7 @@ https://raw.githubusercontent.com/zvventuresllc/gtm-skills/main/agents/gtm-agent
 | Stage (annual revenue) | Segment | File | Status |
 |---|---|---|---|
 | $0 to $1M (0 to 1) | Enterprise | [`stage-0-1m-enterprise.md`](stage-0-1m-enterprise.md) | Available |
+| $0 to $1M (0 to 1) | Mid-market | [`stage-0-1m-mid-market.md`](stage-0-1m-mid-market.md) | Available |
 | $1M to $10M | Enterprise | [`stage-1-10m-enterprise.md`](stage-1-10m-enterprise.md) | Available |
 | $10M to $50M | TBD | `stage-10-50m-<segment>.md` | Planned |
 | $50M to $100M | TBD | `stage-50-100m-<segment>.md` | Planned |
@@ -37,6 +38,20 @@ Use this prompt only when all of these are true:
 - **Founder inputs:** the founder can supply best customers or closed-won deals (or, if there are none, their own experience of the problem), answer the five gating questions, and write the first outbound email.
 
 What the agent will not do: send, publish or delete without founder sign-off; run paid acquisition, SEO, webinars or other Hold tactics; start a design partnership without a success definition, a decision date and a named buyer.
+
+## Qualifications: `stage-0-1m-mid-market.md`
+
+Use this prompt only when all of these are true:
+
+- **Company:** B2B, selling to mid-market buyers. One segment only. If the founder is running enterprise or SMB alongside mid-market, this prompt isn't the right one.
+- **Stage:** before product-market fit, up to about $1M in annual revenue, usually months 0 to 18. The goal is fifty real conversations with the named ICP this quarter, then 3 paid design partners within the first 90 days.
+- **Motion:** founder-led, run as two separately tracked workstreams: thought leadership and community on one side, direct selling on the other. The founder runs every call, debriefs the agent after each one, and approves every send.
+- **Hivekind:** the company is a Hivekind customer or is onboarding, with a workspace and MCP v2 access (13 domain tools). Paid provider operations need the founder's approval for each run.
+- **CRM:** none needed. Hivekind is the record at this stage. The agent will not connect or recommend a separate CRM such as HubSpot.
+- **Team:** the founder plus at most one generalist, no agency, tooling under $500 per month.
+- **Founder inputs:** the founder can supply best customers or closed-won deals (or their own experience of the problem), answer the five gating questions, and write the first outbound email.
+
+What the agent will not do: send, publish or delete without founder sign-off; average the two motions into one campaign or one reported number; set up a separate CRM; run paid acquisition, SEO, ABM or other Hold tactics; start a Test tactic without a kill date; start a design partnership without a success definition, a decision date and a named buyer.
 
 ## Qualifications: `stage-1-10m-enterprise.md`
 
