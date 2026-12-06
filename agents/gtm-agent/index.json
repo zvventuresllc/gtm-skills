@@ -143,6 +143,35 @@
       "goal": "One channel that forecasts pipeline with confidence bands, a written sales motion, and a decision on the first 1-2 AEs by day 90"
     },
     {
+      "id": "stage-1-10m-smb",
+      "file": "stage-1-10m-smb.md",
+      "version": "1.0.0",
+      "self_update": "daily",
+      "daily_routine": "weekdays, started by a scheduled task in the personal agent",
+      "status": "available",
+      "stage": "1-10",
+      "annual_revenue_usd": {
+        "min": 1000000,
+        "max": 10000000
+      },
+      "segment": "smb",
+      "business_model": "b2b",
+      "motion": "community-led, self-serve and low-touch; founder closes deals that need a human close",
+      "optional_integrations": [
+        "hubspot"
+      ],
+      "qualifications": [
+        "B2B company selling to SMB, one segment only",
+        "Product-market fit with a first customer base, about $1M to $10M annual revenue",
+        "Most buyers start self-serve; founder closes deals that need a human close, stays on weekly customer calls and approves every send",
+        "Hivekind workspace with MCP v2 access",
+        "External CRM optional; if HubSpot, founder can authorise the Hivekind HubSpot connector",
+        "No sales hire until the hiring gate is met; no SDR team until the first AE ramps",
+        "Founder can supply closed-won and closed-lost deals, opportunity sources, self-serve conversion data and budget figures"
+      ],
+      "goal": "One repeatable channel with a defensible cost per opportunity, a self-serve path that converts measurably, and a decision on the first sales hire by day 90"
+    },
+    {
       "id": "stage-10-50m",
       "status": "planned",
       "annual_revenue_usd": {
