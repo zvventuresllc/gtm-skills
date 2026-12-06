@@ -60,6 +60,7 @@ https://raw.githubusercontent.com/zvventuresllc/gtm-skills/main/agents/gtm-agent
 | $0 to $1M (0 to 1) | SMB | [`stage-0-1m-smb.md`](stage-0-1m-smb.md) | Available |
 | $1M to $10M | Enterprise | [`stage-1-10m-enterprise.md`](stage-1-10m-enterprise.md) | Available |
 | $1M to $10M | Mid-market | [`stage-1-10m-mid-market.md`](stage-1-10m-mid-market.md) | Available |
+| $1M to $10M | SMB | [`stage-1-10m-smb.md`](stage-1-10m-smb.md) | Available |
 | $10M to $50M | TBD | `stage-10-50m-<segment>.md` | Planned |
 | $50M to $100M | TBD | `stage-50-100m-<segment>.md` | Planned |
 
@@ -130,6 +131,20 @@ Use this prompt only when all of these are true:
 
 What the agent will not do: send, publish or delete without founder sign-off; merge the two motions into one reported number; start a second channel before the first forecasts; run more than one capped test, or any test without a budget cap, a kill criterion and a review date; report blended CAC payback; recommend a sales hire before the hiring gate is met; overwrite HubSpot records; run brand campaigns, broad programmatic or other Hold tactics.
 
+## Qualifications: `stage-1-10m-smb.md`
+
+Use this prompt only when all of these are true:
+
+- **Company:** B2B, selling to SMB buyers. One segment only. If the company is opening mid-market or enterprise alongside SMB, this prompt isn't the right one.
+- **Stage:** product-market fit with a first customer base, about $1M to $10M in annual revenue. The goal is one repeatable channel with a defensible cost per opportunity, a self-serve path that converts measurably, and a decision on the first sales hire within 90 days, made only if deals still need a human close.
+- **Motion:** community-led, self-serve and low-touch. The website explains, prices and converts, lifecycle email follows up, and most buyers reach first value without a rep. The founder closes the deals that need a human close and stays on weekly customer calls.
+- **Hivekind:** the company is a Hivekind customer or is onboarding, with a workspace and MCP v2 access (13 domain tools). Paid provider operations need the founder's approval for each run.
+- **CRM:** an external CRM is optional. If it is HubSpot, the founder can authorise Hivekind's built-in HubSpot connector, which reads closed-won deals, infers the ICP rubric and classifies clients and partners.
+- **Team:** one demand generation owner, one content owner and fractional design. No sales hire until the hiring gate is met; no SDR team until the first AE ramps.
+- **Founder inputs:** the founder can supply closed-won and closed-lost deals (or connect HubSpot to read them), the source of each opportunity, self-serve conversion data, and budget figures for the economics check, and can name the communities where buyers gather.
+
+What the agent will not do: send, publish or delete without founder sign-off; staff an enterprise sales motion at SMB price points; run more than one capped test, or any test without a budget cap, a kill criterion and a review date; start a second channel before the first is repeatable; report MQLs without the MQL to SQL rate; recommend a sales hire before the hiring gate is met; overwrite HubSpot records; run outbound programs, ABM, retargeting, PR and analyst relations or other Hold tactics.
+
 ## Daily routine: set up the scheduled run
 
 Every prompt has a Daily routine section. Once a day the agent works without waiting for the founder. It sweeps yesterday's meetings and proposals into Hivekind, works the inbox, checks signals and intro paths, preps a brief for each of today's calls, queues drafts for approval, and ends with a morning brief. The steps follow the prompt's current phase and its companion skills.
@@ -179,6 +194,7 @@ In Claude, this is a scheduled task. Other personal agents call it a routine, an
 
 To change the time, edit the scheduled task. To pause the routine, pause the task. The agent still runs the routine at the start of the founder's first session that day.
 
+## Adding a prompt
 
 - File name: `stage-<low>-<high>m-<segment>.md`, for example `stage-1-10m-enterprise.md` or `stage-10-50m-mid-market.md`.
 - Add a row to the Prompts table, a Qualifications section here, and an entry in `index.json` with a `version`.
