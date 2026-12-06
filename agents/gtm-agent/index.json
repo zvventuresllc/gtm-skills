@@ -114,6 +114,35 @@
       "goal": "A written sales motion, one channel with a defensible cost per opportunity, and a decision on the first 1-2 AEs by day 90"
     },
     {
+      "id": "stage-1-10m-mid-market",
+      "file": "stage-1-10m-mid-market.md",
+      "version": "1.0.0",
+      "self_update": "daily",
+      "daily_routine": "weekdays, started by a scheduled task in the personal agent",
+      "status": "available",
+      "stage": "1-10",
+      "annual_revenue_usd": {
+        "min": 1000000,
+        "max": 10000000
+      },
+      "segment": "mid-market",
+      "business_model": "b2b",
+      "motion": "founder-led to first sales hires, two separately reported motions (marketing-led; sales-led)",
+      "optional_integrations": [
+        "hubspot"
+      ],
+      "qualifications": [
+        "B2B company selling to mid-market, one segment only",
+        "Product-market fit with a first customer base, about $1M to $10M annual revenue",
+        "Founder still closes most deals, stays on weekly customer calls and approves every send",
+        "Hivekind workspace with MCP v2 access",
+        "External CRM optional; if HubSpot, founder can authorise the Hivekind HubSpot connector",
+        "No VP Sales or VP Marketing; AEs only once the hiring gate is met",
+        "Founder can supply closed-won and closed-lost deals, opportunity sources and budget figures"
+      ],
+      "goal": "One channel that forecasts pipeline with confidence bands, a written sales motion, and a decision on the first 1-2 AEs by day 90"
+    },
+    {
       "id": "stage-10-50m",
       "status": "planned",
       "annual_revenue_usd": {
