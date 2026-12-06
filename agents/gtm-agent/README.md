@@ -71,3 +71,10 @@ What the agent will not do: send, publish or delete without founder sign-off; st
 - File name: `stage-<low>-<high>m-<segment>.md`, for example `stage-1-10m-enterprise.md` or `stage-10-50m-mid-market.md`.
 - Add a row to the Prompts table, a Qualifications section here, and an entry in `index.json`.
 - Keep each prompt self-contained. A spawned agent should be able to run from that one file.
+
+## Versions and daily self-update
+
+`stage-0-1m-enterprise.md` carries a Prompt ID, a Version line and its Source URL at the top. A running agent fetches the source once a day and adopts a newer version. An update can tighten rules but cannot loosen approval, send, publish, delete or spend rules without the founder's sign-off.
+
+- Bump the Version line, and the matching `version` in `index.json`, on every change to a prompt that has one. An agent compares versions, so a change without a bump is never picked up.
+- Agents also list `plugins/hivekind/skills` daily, so a new skill becomes visible to running agents without a prompt change.
