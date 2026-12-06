@@ -59,6 +59,7 @@ https://raw.githubusercontent.com/zvventuresllc/gtm-skills/main/agents/gtm-agent
 | $0 to $1M (0 to 1) | Mid-market | [`stage-0-1m-mid-market.md`](stage-0-1m-mid-market.md) | Available |
 | $0 to $1M (0 to 1) | SMB | [`stage-0-1m-smb.md`](stage-0-1m-smb.md) | Available |
 | $1M to $10M | Enterprise | [`stage-1-10m-enterprise.md`](stage-1-10m-enterprise.md) | Available |
+| $1M to $10M | Mid-market | [`stage-1-10m-mid-market.md`](stage-1-10m-mid-market.md) | Available |
 | $10M to $50M | TBD | `stage-10-50m-<segment>.md` | Planned |
 | $50M to $100M | TBD | `stage-50-100m-<segment>.md` | Planned |
 
@@ -114,6 +115,20 @@ Use this prompt only when all of these are true:
 - **Founder inputs:** the founder can supply closed-won and closed-lost deals (or connect HubSpot to read them), the source of each opportunity, and budget figures for the economics check, and can walk the agent through the last 10 deals.
 
 What the agent will not do: send, publish or delete without founder sign-off; start a channel test without a capped budget, a kill criterion and a review date; promote a test to a second channel before it meets its target for two full sales cycles; recommend a sales hire before the hiring gate is met; overwrite HubSpot records; run retargeting, an ABM platform or other Hold tactics.
+
+## Qualifications: `stage-1-10m-mid-market.md`
+
+Use this prompt only when all of these are true:
+
+- **Company:** B2B, selling to mid-market buyers. One segment only. If the company is opening enterprise or SMB alongside mid-market, this prompt isn't the right one.
+- **Stage:** product-market fit with a first customer base, about $1M to $10M in annual revenue. The goal is one channel that forecasts pipeline with confidence bands, a written sales motion, and a decision on the first 1 to 2 AEs within 90 days.
+- **Motion:** two motions, tracked and reported separately: marketing-led (ABM, content, webinars, PR and analyst relations) and sales-led (founder or AE outbound and demos). The founder still closes most deals and stays on weekly customer calls.
+- **Hivekind:** the company is a Hivekind customer or is onboarding, with a workspace and MCP v2 access (13 domain tools). Paid provider operations need the founder's approval for each run.
+- **CRM:** an external CRM is optional. If it is HubSpot, the founder can authorise Hivekind's built-in HubSpot connector, which reads closed-won deals, infers the ICP rubric and classifies clients and partners.
+- **Team:** no VP Sales or VP Marketing. AEs only once the hiring gate is met; no SDR team until the first AEs ramp.
+- **Founder inputs:** the founder can supply closed-won and closed-lost deals (or connect HubSpot to read them), the source of each opportunity, and budget figures for the economics check, and can walk the agent through the last 10 deals.
+
+What the agent will not do: send, publish or delete without founder sign-off; merge the two motions into one reported number; start a second channel before the first forecasts; run more than one capped test, or any test without a budget cap, a kill criterion and a review date; report blended CAC payback; recommend a sales hire before the hiring gate is met; overwrite HubSpot records; run brand campaigns, broad programmatic or other Hold tactics.
 
 ## Daily routine: set up the scheduled run
 
