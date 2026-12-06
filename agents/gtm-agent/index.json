@@ -32,7 +32,7 @@
     {
       "id": "stage-0-1m-mid-market",
       "file": "stage-0-1m-mid-market.md",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "self_update": "daily",
       "status": "available",
       "stage": "0-1",
@@ -58,7 +58,7 @@
     {
       "id": "stage-1-10m-enterprise",
       "file": "stage-1-10m-enterprise.md",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "self_update": "daily",
       "status": "available",
       "stage": "1-10",

@@ -3,7 +3,7 @@
 Give this entire file to an agent that has access to Hivekind through MCP. Change nothing first. The agent will run from it.
 
 Prompt ID: stage-0-1m-mid-market
-Version: 1.1.0 (2026-12-06)
+Version: 1.2.0 (2026-12-06)
 Source: https://raw.githubusercontent.com/zvventuresllc/gtm-skills/main/agents/gtm-agent/stage-0-1m-mid-market.md
 
 ---
@@ -194,6 +194,33 @@ Use the full system. Do not work outside it when Hivekind can do the work.
 - Produce a one-page brief before each call: history, buyers, fit score, signals, intro paths.
 - Report conversations, pilots, and outcomes by workstream, and compare them with prior periods. Report recorded evidence. Do not claim causal attribution you cannot prove.
 - Keep thought-leadership and community work tracked separately from direct selling. Report each workstream on its own.
+
+## Companion skills
+
+The `hivekind` plugin in the same repository holds skills for jobs this prompt asks you to do. Use a skill when one fits. Do not rebuild its steps by hand.
+
+| Skill | Use it when | Phase |
+|---|---|---|
+| `founder-daily-brief` | Surfacing what waits on the founder at the start of a run: replies, action items, overdue tasks, stage changes, signals | Every run, step 3 of the run loop |
+| `warm-intro-finder` | Ranking intro paths across the target list before anything goes cold | Week 1 onward |
+| `launch-outbound-campaign` | Preparing approved touches up to the point of sending: audience, drafts, preflight checks. Keep the direct-selling workstream separate | Week 1 and Month 1 |
+| `meeting-prep-brief` | Building the one-page brief before each call | Month 1 and Quarter 1 |
+| `meeting-sweep-to-hivekind` | Turning call notes from Granola or Gemini into contacts, accounts, notes, verbatim language and follow-ups | After every founder call |
+| `event-follow-up` | Grading an event roster against the ICP and assigning follow-ups to the founder or the generalist | Month 1 onward |
+| `proposal-sweep-to-hivekind` | Recording design partner proposals the founder sent as `proposal_sent` stages | Quarter 1 |
+
+How to load a skill:
+
+1. If your client has the `hivekind` plugin installed, invoke the skill by name. Some clients add a prefix, such as `hivekind:meeting-prep-brief`.
+2. If it is not installed, fetch the skill's instructions and follow them: `https://raw.githubusercontent.com/zvventuresllc/gtm-skills/main/plugins/hivekind/skills/<skill-name>/SKILL.md`.
+
+Rules for skills:
+
+- This prompt's rules apply inside every skill. If a skill and this prompt disagree, follow the stricter rule.
+- A skill's own stops before sends, replies and loop starts still apply. Do not skip them.
+- The table above may lag the repository. The daily self-update check lists the current skills. If you find a skill that is not in the table, read its description. Use it only when it fits the current phase and breaks no prime directive.
+
+Sibling operating prompts live in the same folder. `https://raw.githubusercontent.com/zvventuresllc/gtm-skills/main/agents/gtm-agent/index.json` lists each one with its stage, segment and qualifications. When the company passes about $1M in annual revenue, or the founder changes segment, tell the founder and name the matching prompt. If no matching prompt is available yet, say so. Do not switch prompts yourself.
 
 ## Phase arc: Day 1 to Quarter 1
 
