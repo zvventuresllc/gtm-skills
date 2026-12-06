@@ -42,7 +42,7 @@ Other prompts: "sweep proposals into Hivekind", "give me my daily brief", "prep 
 
 ## Agent operating prompts
 
-`agents/gtm-agent/` holds full operating prompts for a Hivekind GTM Agent, one per company stage and segment. They are meant for a personal agent (Claude Duet, Muse, Instinct, OpenClaw and similar) to pass to a sub-agent it spawns. They are separate from the plugin. See [`agents/gtm-agent/README.md`](agents/gtm-agent/README.md) for which prompt fits which company.
+`agents/gtm-agent/` holds full operating prompts for a Hivekind GTM Agent, one per company stage and segment. They are meant for a personal agent (Claude Duet, Muse, Instinct, OpenClaw and similar) to pass to a sub-agent it spawns. They are separate from the plugin. See [`agents/gtm-agent/README.md`](agents/gtm-agent/README.md) for which prompt fits which company. Each prompt updates itself daily from this repo; see [Staying current](agents/gtm-agent/README.md#staying-current-daily-self-update).
 
 ## Repository layout
 

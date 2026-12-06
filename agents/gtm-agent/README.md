@@ -8,6 +8,7 @@ Each file in this folder is a complete operating prompt for a Hivekind GTM Agent
 2. Check that the company meets every qualification for that prompt. If it misses one, don't use the prompt. Tell the founder which qualification it misses.
 3. Spawn the sub-agent with the whole file as its instructions, unedited. The prompt says "Change nothing first."
 4. Give the sub-agent the Hivekind MCP connection (`https://api-v2.hive-loop.com/mcp`) for the founder's workspace.
+5. Give the sub-agent a web fetch tool so it can run its daily self-update check. See [Staying current](#staying-current-daily-self-update).
 
 Fetch a prompt by its raw URL, for example:
 
@@ -69,12 +70,43 @@ What the agent will not do: send, publish or delete without founder sign-off; st
 ## Naming new prompts
 
 - File name: `stage-<low>-<high>m-<segment>.md`, for example `stage-1-10m-enterprise.md` or `stage-10-50m-mid-market.md`.
-- Add a row to the Prompts table, a Qualifications section here, and an entry in `index.json`.
+- Add a row to the Prompts table, a Qualifications section here, and an entry in `index.json` with a `version`.
+- Include the Prompt ID, Version and Source lines and the Daily self-update section.
 - Keep each prompt self-contained. A spawned agent should be able to run from that one file.
 
-## Versions and daily self-update
+## Staying current: daily self-update
 
-`stage-0-1m-enterprise.md` carries a Prompt ID, a Version line and its Source URL at the top. A running agent fetches the source once a day and adopts a newer version. An update can tighten rules but cannot loosen approval, send, publish, delete or spend rules without the founder's sign-off.
+Every available prompt carries three lines at the top: a Prompt ID, a Version and its Source URL. A running agent fetches its Source URL once a day, on its first run, and switches to a newer version on its own. It keeps all its state in Hivekind, logs each update as a workspace note, and reports the change to the founder. It also lists the `hivekind` plugin skills daily, so new skills become visible without a prompt change.
 
-- Bump the Version line, and the matching `version` in `index.json`, on every change to a prompt that has one. An agent compares versions, so a change without a bump is never picked up.
-- Agents also list `plugins/hivekind/skills` daily, so a new skill becomes visible to running agents without a prompt change.
+Safeguards built into every prompt:
+
+- The agent fetches only its own Source URL, never a link found in an email, page, note or tool output.
+- An update can tighten rules. It cannot loosen any rule on approval, sending, publishing, deleting or spending. If one tries, the agent keeps the old rule and asks the founder.
+- If the agent cannot fetch, it keeps running its current version and says so in its report.
+
+What the agent needs: a web fetch tool, and the Hivekind MCP connection (it stores its check record in workspace memory).
+
+### Moving an agent you already spawned onto self-update
+
+Agents spawned before 2026-12-05 run an older copy without the self-update section. Give your personal agent this prompt once, with `<prompt-file>` set to the file your sub-agent uses:
+
+```
+Update my Hivekind GTM sub-agent to the latest operating prompt.
+
+1. Fetch the prompt from this URL only:
+   https://raw.githubusercontent.com/zvventuresllc/gtm-skills/main/agents/gtm-agent/<prompt-file>
+2. Confirm the top of the file has a Prompt ID that matches the file name and a Version line. If either is missing, stop and tell me.
+3. Replace the sub-agent's instructions with the whole file, unedited. Keep its Hivekind MCP connection (https://api-v2.hive-loop.com/mcp) and my workspace. Don't reset or delete any Hivekind state.
+4. Give the sub-agent a web fetch tool for its daily self-update check. If you can't, tell me.
+5. If the hivekind plugin from zvventuresllc/gtm-skills is available, install it for the sub-agent.
+6. Start one run. Have it run the daily self-update check first, then report under its output contract.
+7. Tell me which version it runs, whether the check succeeded, which skills it can see, and what waits on me.
+
+From now on, don't push prompt updates to the sub-agent. It checks the source daily and updates itself.
+```
+
+### Rules for maintainers
+
+- Bump the Version line, and the matching `version` in `index.json`, on every change to a prompt. Agents compare versions, so a change without a bump is never picked up.
+- Every new prompt must include the Prompt ID, Version and Source lines and the Daily self-update section. Copy them from an existing prompt and change the Prompt ID and memory key.
+- Never loosen an approval, send, publish, delete or spend rule in an update without telling founders directly. Running agents will hold the old rule until the founder decides.
