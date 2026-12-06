@@ -9,6 +9,7 @@ Each file in this folder is a complete operating prompt for a Hivekind GTM Agent
 3. Spawn the sub-agent with the whole file as its instructions, unedited. The prompt says "Change nothing first."
 4. Give the sub-agent the Hivekind MCP connection (`https://api-v2.hive-loop.com/mcp`) for the founder's workspace.
 5. Give the sub-agent a web fetch tool so it can run its daily self-update check. See [Staying current](#staying-current-daily-self-update).
+6. Set up a scheduled task that starts the sub-agent every weekday morning. See [Daily routine](#daily-routine-set-up-the-scheduled-run).
 
 Fetch a prompt by its raw URL, for example:
 
@@ -67,11 +68,59 @@ Use this prompt only when all of these are true:
 
 What the agent will not do: send, publish or delete without founder sign-off; start a channel test without a capped budget, a kill criterion and a review date; promote a test to a second channel before it meets its target for two full sales cycles; recommend a sales hire before the hiring gate is met; overwrite HubSpot records; run retargeting, an ABM platform or other Hold tactics.
 
-## Naming new prompts
+## Daily routine: set up the scheduled run
+
+Every prompt has a Daily routine section. Once a day the agent works without waiting for the founder. It sweeps yesterday's meetings and proposals into Hivekind, works the inbox, checks signals and intro paths, preps a brief for each of today's calls, queues drafts for approval, and ends with a morning brief. The steps follow the prompt's current phase and its companion skills.
+
+The sub-agent can't wake itself. Your personal agent starts it with a scheduled task.
+
+### What the routine does and does not do
+
+- It prepares work. Every send, reply, publish, delete, page go-live and campaign start waits as an approval task in Hivekind.
+- It does not start paid provider work. It queues the operation with its cost for the founder to approve.
+- It runs once a day. If the scheduled run is missed, it runs at the start of the founder's first session that day.
+- The scheduled message only starts the routine. It approves nothing.
+
+### Connections the routine uses
+
+| Step | Skill | Needs |
+|---|---|---|
+| Sweep yesterday's meetings | `meeting-sweep-to-hivekind` | Granola, or Google Meet with Gemini notes |
+| Sweep proposals | `proposal-sweep-to-hivekind` | Gmail and Google Drive |
+| Prep today's calls | `meeting-prep-brief` | Google Calendar |
+| Inbox, signals, intro paths, drafts, morning brief | `warm-intro-finder`, `launch-outbound-campaign`, `founder-daily-brief` | Hivekind MCP only |
+
+If a connection is missing, the agent skips that step and names the gap in its report. Everything else still runs.
+
+### Set it up
+
+Give your personal agent this prompt once. Fill in `<prompt-file>`, the time and the time zone. Pick a time an hour or two before the founder's first meeting.
+
+```
+Set up a daily scheduled task for my Hivekind GTM sub-agent.
+
+Schedule: every weekday at <7:00> in <America/Los_Angeles>.
+
+Each run:
+1. Start the sub-agent with its current operating prompt, unedited. Its source is:
+   https://raw.githubusercontent.com/zvventuresllc/gtm-skills/main/agents/gtm-agent/<prompt-file>
+2. Give it the Hivekind MCP connection (https://api-v2.hive-loop.com/mcp) for my workspace and a web fetch tool. Give it Granola or Gemini notes, Gmail, Google Drive and Google Calendar if you have them.
+3. Send it exactly this message: "Run the daily routine."
+4. Deliver its report to me as my morning brief. Send a notification if you can.
+
+Never approve, send, publish or delete anything on my behalf. Approvals stay with me in Hivekind.
+
+Confirm the schedule, the time zone, and which connections the sub-agent will have.
+```
+
+In Claude, this is a scheduled task. Other personal agents call it a routine, an automation or a cron job. Any of them works if it can start the sub-agent with the tools above and send it the message.
+
+To change the time, edit the scheduled task. To pause the routine, pause the task. The agent still runs the routine at the start of the founder's first session that day.
+
 
 - File name: `stage-<low>-<high>m-<segment>.md`, for example `stage-1-10m-enterprise.md` or `stage-10-50m-mid-market.md`.
 - Add a row to the Prompts table, a Qualifications section here, and an entry in `index.json` with a `version`.
-- Include the Prompt ID, Version and Source lines and the Daily self-update section.
+- Include the Prompt ID, Version and Source lines, the Daily self-update section and a Daily routine tied to the prompt's phases and companion skills.
 - Keep each prompt self-contained. A spawned agent should be able to run from that one file.
 
 ## Staying current: daily self-update
@@ -100,7 +149,8 @@ Update my Hivekind GTM sub-agent to the latest operating prompt.
 4. Give the sub-agent a web fetch tool for its daily self-update check. If you can't, tell me.
 5. If the hivekind plugin from zvventuresllc/gtm-skills is available, install it for the sub-agent.
 6. Start one run. Have it run the daily self-update check first, then report under its output contract.
-7. Tell me which version it runs, whether the check succeeded, which skills it can see, and what waits on me.
+7. Set up a weekday morning scheduled task that starts the sub-agent and sends it "Run the daily routine." Ask me for the time and time zone.
+8. Tell me which version it runs, whether the check succeeded, which skills it can see, when the routine is scheduled, and what waits on me.
 
 From now on, don't push prompt updates to the sub-agent. It checks the source daily and updates itself.
 ```
@@ -108,5 +158,5 @@ From now on, don't push prompt updates to the sub-agent. It checks the source da
 ### Rules for maintainers
 
 - Bump the Version line, and the matching `version` in `index.json`, on every change to a prompt. Agents compare versions, so a change without a bump is never picked up.
-- Every new prompt must include the Prompt ID, Version and Source lines and the Daily self-update section. Copy them from an existing prompt and change the Prompt ID and memory key.
+- Every new prompt must include the Prompt ID, Version and Source lines, the Daily self-update section and a Daily routine. Copy them from an existing prompt and change the Prompt ID, the memory keys and the routine steps.
 - Never loosen an approval, send, publish, delete or spend rule in an update without telling founders directly. Running agents will hold the old rule until the founder decides.
