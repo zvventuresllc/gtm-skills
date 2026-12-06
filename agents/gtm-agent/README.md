@@ -2,6 +2,38 @@
 
 Each file in this folder is a complete operating prompt for a Hivekind GTM Agent. They are written for a personal agent (Claude Duet, Muse, Instinct, OpenClaw and similar) to hand to a new sub-agent it spawns. They are not Claude Code skills and are not part of the `hivekind` plugin.
 
+## For customers: set up with your personal agent
+
+Use this if you are a Hivekind customer with a personal agent such as Claude Duet. It takes one prompt.
+
+### Before you start
+
+1. Connect Hivekind in your personal agent: add the connector `https://api-v2.hive-loop.com/mcp` and sign in to your own workspace. Only you can do this.
+2. Optional: connect Granola or Gemini notes, Gmail, Google Drive and Google Calendar. Without them the agent skips the meeting sweep, the proposal sweep and the call briefs. Everything else still runs.
+
+### Paste this into your personal agent
+
+Fill in the time and time zone. Pick a time an hour or two before your first meeting.
+
+```
+Set up a Hivekind GTM agent for my company.
+
+1. Read https://raw.githubusercontent.com/zvventuresllc/gtm-skills/main/agents/gtm-agent/index.json. Pick the prompt that matches my stage and segment. Ask me if you can't tell.
+2. Check my company against every qualification for that prompt. If we miss one, stop and tell me which.
+3. Spawn a sub-agent with the whole prompt file as its instructions, unedited. Give it my Hivekind connection, a web fetch tool, and any of Granola, Gmail, Google Drive and Google Calendar that I've connected.
+4. If the hivekind plugin from zvventuresllc/gtm-skills can be installed, install it for the sub-agent.
+5. Start its first run and show me its report.
+6. Set up a scheduled task every weekday at <7:00> in <my time zone>. It should start the sub-agent and send it "Run the daily routine." Deliver its report to me as my morning brief.
+
+Never approve, send, publish or delete anything for me. Approvals stay with me in Hivekind.
+```
+
+### What to expect
+
+- The first run asks you the five gating questions: ICP, positioning, use case, competition and proof. Until they are answered, the agent only sweeps meetings and writes the brief.
+- After that, a morning brief arrives each weekday with the day's work queued. You approve it in Hivekind.
+- The agent updates its own prompt daily from this repository. You never paste it again.
+
 ## How a personal agent uses this
 
 1. Find the founder's company stage and segment, then pick the matching row in the table below. Ask the founder if you can't tell.
