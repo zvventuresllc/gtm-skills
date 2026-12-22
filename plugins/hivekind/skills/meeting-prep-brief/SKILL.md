@@ -34,12 +34,13 @@ A one-page brief before a call, built from the user's Hivekind workspace. Works 
 Run these for the resolved account and contacts:
 
 - Account: accounts.get.v2 (stage, tier, owner, tags, campaigns it is in, ICP disqualification).
+- Home context: discover `workspace.advisor.get.v2` in the workspace domain. If available, describe it and read the evidence for the resolved account. If asked why a person or route was selected or who replied, follow the returned decision and outcome references through supported lookups. Keep the source, date and named person on each observation. Report a direct link only when the response identifies one. Include the milestone and any recommended move for this account. If the operation is absent, disabled or denied, continue with permitted contact and account history and identify gaps.
 - History: contacts.timeline.get.v2 for each contact, and with entity_type account for the account. Keep the last 10 items: meetings, notes, emails, task milestones.
 - Last messages: outbox.list.v2 (inbox domain) with the account's domain, last 90 days; inbox.thread.v2 for the main contact if there is a live thread.
 - Buying group: accounts.buyer_groups.get.v2 (intelligence domain). Mark which members are on the call.
 - Fit: icp.score.get.v2 (intelligence domain) for the user's active rubric. If disqualified, give the reason. For why it scored that way, icp.account.breakdown.get.v2.
 - Signals: signals.search.v2 for the account, last 90 days. Keep type, date and source.
-- Events: events.attendance.list.v2 for the account or contacts, to note where they were last seen.
+- Events: events.attendance.list.v2 for the account or contacts, to report the recorded status for each named person. Distinguish registration from verified attendance. Attribute replies to the identified contact and show missing evidence as unknown.
 - Network: network.account.access.get.v2 for the account (LinkedIn members and Channel Partner routes). For the attendees and buying group, network.paths.get.v2 and relationships.batch.get.v2 with their contact_ids. Unknown or syncing means not known, never cold.
 
 ## Step 4 - The brief

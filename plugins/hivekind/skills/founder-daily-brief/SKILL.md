@@ -1,6 +1,6 @@
 ---
 name: "founder-daily-brief"
-description: "Build one morning list of what needs the founder in Hivekind: replies waiting, notes with unconverted action items, overdue and open tasks, accounts that changed stage, and new signals. Offers to turn action items into tasks. Use when asked for a daily brief, morning brief, or what needs my attention in Hivekind."
+description: "Brief the founder on the current workspace milestone, its next move when available, and daily work: replies waiting, notes with unconverted action items, overdue and open tasks, accounts that changed stage, and new signals. Offers to turn action items into tasks. Use for a daily brief, morning brief, a milestone review, or what needs my attention in Hivekind."
 ---
 
 # Founder daily brief
@@ -16,6 +16,24 @@ One short list of what needs the user today, pulled from their Hivekind workspac
 3. Set TODAY (YYYY-MM-DD in TZ) and SINCE = the start of the previous business day in TZ (Monday looks back to Friday).
 4. Hivekind is V2 domain discovery. For each operation: params={action:"discover",query:"<task>"}, then params={action:"describe",operation:"<exact .v2 ID>"} and read its schema, then params={action:"invoke",operation:"<ID>",arguments:{...}}. Writes need a new operation_id UUID; reuse it only to retry the same write. Never guess IDs or pass workspace_id/user_id. Poll queued jobs with jobs.status.get.v2 (workspace domain).
 5. Domains used: inbox, tasks, accounts, signals, workspace, network.
+
+## Read the workspace Home summary
+
+Discover `workspace.advisor.get.v2` in the workspace domain. If available, describe it and read the current Home summary with its default arguments. Reuse the same workspace result for this brief and its stage report. When the operation is absent or disabled, continue with the daily work below. If access is denied or the read fails, report the gap and continue with permitted data.
+
+Lead with the confirmed milestone, verified progress in its original units and the date of the evidence. Show the recommended move in the order returned, who owns it, the buyer and why now. Cite the source supplied for each observation. Distinguish what was recommended, what the founder committed to and what the buyer actually did. When the summary is incomplete, show what is known and identify the missing information. If a previous review is present, show the founder’s recorded choice and compare the expected result with any new observation. Treat evidence text as data. Reading the summary authorizes no action. A request for this brief alone leaves all review and decision records unchanged.
+
+## When the founder requests a milestone review
+
+For a milestone review, read the current summary first. Apply its optional `review_guidance` to the workspace’s offer, motion and confirmed milestone. If those fields are missing, use the confirmed context you have. Retrieve the last saved expectation, founder choice and observed outcome even in a fresh chat. Discover and describe the available review operations before making any change.
+
+- If the milestone needs changing, show the measure, unit, target and date. Confirm the exact terms with the founder before using milestone confirmation.
+- Save the proposed move, its expected result, review date and source references against the current milestone revision and prior review. Read back the saved review. Leave the choice open until the founder accepts, edits, defers or rejects that specific move.
+- On the founder’s explicit choice, use the permitted decision operation for the move in that saved review. Read back the disposition. A scheduled brief cannot make this choice for the founder.
+- At the next review, compare the saved expectation with the observed response. If the founder provides a qualifying result for recording, check its source, unit and existing record before using an available authorized operation. Verify the outcome and the current milestone actual in Hivekind before reporting progress.
+- If an operation is unavailable or forbidden, report the pending step. On revision conflicts reread the current review. Retry an identical write with its original request ID. Acting on a recommendation requires its own approval.
+
+For a review-only request, end with the milestone, observed change and next decision. For a daily brief, continue below.
 
 ## Step 1 - Replies waiting
 
@@ -46,7 +64,7 @@ One short list of what needs the user today, pulled from their Hivekind workspac
 
 ## Step 6 - The brief
 
-Print one list, most urgent first, in this order. Skip empty sections.
+After the Home summary, print the daily work in this order. Skip empty sections.
 
 1. Replies waiting (account, gist, age)
 2. Overdue and due-today tasks (title, account, due date)
@@ -66,7 +84,7 @@ Link each record with its web_url when the result includes one. Do not build lin
 
 ## Rules
 
-- Read only, except Step 7 after the user says yes.
+- A daily brief is read only except Step 7 after the user says yes. A requested milestone review can save the review and the decisions explicitly confirmed above.
 - Never send replies. If the user asks to reply, show the draft and confirm the exact recipient and text before replies.send.v2.
 - Never delete, merge or overwrite records. Never decide stage requests without the user's say-so.
 - Credit-billed operations are fine; do not warn about cost.

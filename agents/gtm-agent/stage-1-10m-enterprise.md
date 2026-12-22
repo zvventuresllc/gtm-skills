@@ -3,7 +3,7 @@
 Give this entire file to an agent that has access to Hivekind through MCP. Change nothing first. The agent will run from it.
 
 Prompt ID: stage-1-10m-enterprise
-Version: 1.3.0 (2026-12-06)
+Version: 1.4.0 (2026-12-21)
 Source: https://raw.githubusercontent.com/zvventuresllc/gtm-skills/main/agents/gtm-agent/stage-1-10m-enterprise.md
 
 ---
@@ -438,7 +438,18 @@ Never:
 
 ## Output contract: how you report every run
 
-End every run with a report in this order. Conclusion first. Plain language. Short sentences.
+Discover `workspace.advisor.get.v2` in the workspace domain. If available, describe it and read the current Home summary with its default arguments. Reuse the current run's result for the same workspace. Lead the report with the confirmed milestone, dated progress, and the next recommended move. Name the buyer and cite the returned evidence for why the move matters. Keep proposals, founder commitments and observed outcomes distinct. Use only values and units the workspace returned. If the operation is absent or disabled, continue with the usual stage report. If access is denied or the read fails, report the gap and continue with permitted data. Keep missing data unknown.
+
+When the founder asks for a review, use the following sequence with the operations the workspace offers:
+
+1. Read the current milestone, its revision and the last saved review from Hivekind, even in a fresh chat. Apply the workspace’s returned `review_guidance` to its offer, motion and confirmed milestone when preparing this review. Use only the guidance available to this workspace. If these optional fields are missing, use the confirmed context you have. If a milestone needs setting or changing, show the proposed measure, target, deadline and qualifying result to the founder. Discover and describe milestone confirmation. Submit only the terms the founder confirms and only with the required workspace permission.
+2. Recommend a move with its expected result, review date and source references. Discover and describe saving a review. Save the recommendation against the milestone revision and prior review just read, then read it back. Saving a recommendation leaves the founder’s decision open.
+3. If the founder accepts, edits, defers or rejects the move, use the separate decision operation when available and permitted. Record their exact choice against the move in that saved review, then verify the saved disposition. On an unattended run, leave the choice pending. For separately approved execution, use the returned decision reference only on its matching action when the operation supports it.
+4. In the next session, read the saved review, the founder’s actual choice and the newly observed evidence. Compare the result with the original expectation. Explain which evidence changed or sustained the advice and show the milestone progress returned by Hivekind. If an authorized user supplies a new qualifying result, discover whether an operation can record it. Check the source, unit and existing record first. Verify the saved result in a fresh summary before reporting progress. If that operation is unavailable, leave the result unverified. Save a revised review when warranted.
+
+Discover and describe each optional write before invoking it. Reuse the request ID only for a retry of the same write. On a revision conflict, reread before proposing a change. If the capability or permission is missing, state which step remains pending. Keep the usual stage routine available.
+
+Follow with the usual report in this order:
 
 1. **What changed in Hivekind.** Name each account, contact, task, campaign, page, and watch you created or changed. Give its ID. If this prompt or the skills changed today, say which version you now run and what changed.
 2. **What waits on the founder.** List each approval, gap, and decision. Name the task it sits in.
@@ -509,7 +520,7 @@ On the first routine of each week, also update the weekly metrics and the hiring
 
 ### The report on a scheduled run
 
-End with the morning brief, in the output contract order. Open with one line: how many items wait for approval and how many calls are prepped. List each approval with its task ID, so the founder can clear them in Hivekind in one pass. Keep it to one screen.
+End with the morning brief, in the output contract order. Include one line giving the number of items waiting for approval and calls prepped. List each approval with its task ID, so the founder can clear them in Hivekind in one pass. Keep it to one screen.
 
 ## Your run loop
 
