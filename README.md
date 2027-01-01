@@ -6,6 +6,7 @@ GTM system skills for Claude, packaged as a plugin marketplace.
 
 | Plugin | Skills | Requires |
 |---|---|---|
+| `hivekind` | `setup-revenue-library`: review and seed founder-approved context, then use it for one real decision | Hivekind connector for persistence. A supplied pitch or buyer note can start a preview |
 | `hivekind` | `meeting-sweep-to-hivekind`: sweeps yesterday's and today's Granola or Gemini (Google Meet) notes (safe to schedule, e.g. 6 am, 12 noon and 6 pm) into Hivekind contacts, accounts, debrief notes and tasks | Hivekind connector, plus Granola or Google Drive and Google Calendar |
 | | `proposal-sweep-to-hivekind`: finds proposals sent in the last few days (Gmail subjects or PDF names, and Drive docs shared outside your domain), matches them to accounts by email domain (falling back to the recipient's contact record), moves them to `proposal_sent` with a note, and lists unmatched proposals; cc the founder on proposals so they're seen | Hivekind connector, plus Gmail and/or Google Drive |
 | | `founder-daily-brief`: the workspace milestone and recommended move when available, followed by replies waiting, unconverted action items, overdue tasks, stage changes and new signals; offers to turn action items into tasks | Hivekind connector |
@@ -35,6 +36,8 @@ In the Claude app, add this repository as a plugin marketplace from the plugin s
 Connect Granola, or Google Drive and Google Calendar for Gemini notes, the same way.
 
 ## Use
+
+New founders can start with [Set up my Revenue Library](agents/gtm-agent/revenue-library-setup.md) from a personal-agent channel or a Claude Project.
 
 Ask Claude to "sweep today's meetings into Hivekind". The skill reads your identity from Hivekind, treats your email domain as internal, and uses whichever notetaker is connected. Meetings marked "Private - Skip" are always skipped. It never deletes, merges, sends email or starts campaigns.
 

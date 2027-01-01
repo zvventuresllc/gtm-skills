@@ -2,6 +2,8 @@
 
 Each file in this folder is a complete operating prompt for a Hivekind GTM Agent. They are written for a personal agent (Claude Duet, Muse, Instinct, OpenClaw and similar) to hand to a new sub-agent it spawns. They are not Claude Code skills and are not part of the `hivekind` plugin.
 
+Starting with an empty or partial Library? Run [Revenue Library setup](revenue-library-setup.md) before enabling a scheduled GTM routine.
+
 ## For customers: set up with your personal agent
 
 Use this if you are a Hivekind customer with a personal agent such as Claude Duet. It takes one prompt.
