@@ -6,7 +6,7 @@ Use the [setup skill](../../plugins/hivekind/skills/setup-revenue-library/SKILL.
 
 Give the personal agent the setup skill or its pinned repository revision. Start in a founder-only conversation connected to the intended Hivekind workspace. If the request starts in a channel with other members, the agent can acknowledge it and direct the founder to a private conversation. The founder brings a selected excerpt to that conversation and resumes there. A shared-channel update should only say that setup is pending, verified, or needs the founder's attention. Share it only when the founder asks and confirms the destination.
 
-Use one workspace per onboarding thread. At a handoff, recheck workspace and owner. Keep private notes and approvals in the founder's private session. Do not start scheduled runs during setup.
+Use one workspace per onboarding thread. At a handoff, recheck workspace and owner. Keep private notes and approvals in the founder's private session. Keep setup on demand. Offer daily delivery only after a successful private readback.
 
 ## Claude in a Project or project folder
 
@@ -22,6 +22,12 @@ After saving, open a fresh private session with the same workspace:
 
 If the connector is unavailable, keep going in preview mode. A session with missing approval or readback remains incomplete. Reopen the existing session or preview before requesting approval again.
 
+## The next morning
+
+Ask for “My first-week daily move” using the [founder daily brief](../../plugins/hivekind/skills/founder-daily-brief/SKILL.md). It should connect yesterday's decision to one action today, explain what changed, and name the buyer response to look for. Example: “Ask the ops lead to show you last Friday's reconciliation. Yesterday they described the pain, but we still need to know who owns the budget. A walkthrough with the owner would justify exploring a pilot.”
+
+Run the first brief on demand in a private session. If the founder wants delivery, have them confirm frequency, local time and timezone, workspace, and a private destination the host can actually deliver to. Test delivery with a harmless message before using founder context. Use one schedule per founder and workspace and record where the founder can pause it. A Duet channel can point to the private brief only if the founder separately asks for that status. In a Project or folder without supported private delivery, keep the on-demand command. Resume from the latest confirmed evidence after a missed run. Avoid replaying old briefs.
+
 ## First pilot
 
 Use a synthetic pitch and buyer note first. Exercise a no-website preview, an existing partial Library and a fresh-session read. Verify that a shared channel reveals no private source, cross-workspace resume stops, and declining or missing write access leaves records untouched. Check recovery after an uncertain or partial save using a disposable test workspace before any founder pilot.
@@ -32,6 +38,7 @@ With Raj's approval, observe one real founder session in each surface before ena
 |---|---|
 | During setup | Minutes to the founder's first useful decision, where they hesitated, what they corrected and what could be saved and read back |
 | Fresh session | Whether it found the right workspace and reused the approved context without asking the founder to repeat it |
+| Next morning | Whether the brief arrived in the expected place, the founder acted, and whether it saved time or affected a choice |
 | By day seven | Original plan, action taken, observed buyer evidence, change in decision, and the founder's own verdict on usefulness |
 
 Record missing buyer evidence as inconclusive. Use the first observed recurring friction to choose the next iteration. Keep raw source material in the founder's approved workspace or private context.
