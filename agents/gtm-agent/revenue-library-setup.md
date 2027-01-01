@@ -32,6 +32,18 @@ Run the first brief on demand in a private session. If the founder wants deliver
 
 Use a synthetic pitch and buyer note first. Exercise a no-website preview, an existing partial Library and a fresh-session read. Verify that a shared channel reveals no private source, cross-workspace resume stops, and declining or missing write access leaves records untouched. Check recovery after an uncertain or partial save using a disposable test workspace before any founder pilot.
 
+### Pilot acceptance cases
+
+Use synthetic inputs and approved pilot revisions. Run each applicable case in the actual Duet and Claude Project or folder setup. Record the version loaded, the result, and the exact blocker when a host cannot complete a case.
+
+| Case | Pass evidence |
+|---|---|
+| Version changes between runs | Start with an older skill. Make a newer pilot revision available from the configured source using the surface's supported update path. Before the next applicable run, show the check and the revision in use, then demonstrate a harmless behavior specific to the new revision. Checking a skill list or announcing a version is insufficient. For the stage agent, trigger the first run on a new founder-local day. |
+| Pinned, offline or manual refresh | Confirm that a pinned Project copy stays pinned until refreshed and a fetch failure reports the actual version in use. Where the host requires an explicit refresh, test that path and record that the update is manual. Compare the next run with the refreshed skill. Confirm version changes preserve workspace and approval boundaries. |
+| Founder asks “How do I connect or resume?” | In a private session, diagnose a missing connector or wrong workspace, give one verified next step and expected screen state, then resume without restarting the interview. In a shared channel, keep the reply audience-safe. |
+| Founder asks “Why can't I start?” | With a synthetic paused or syncing sender and an unverified readiness prerequisite, distinguish a wait, a founder settings action, and a support escalation. Give a verified destination and a way to confirm recovery. Never infer that launch is safe or activate anything. |
+| Daily recommendation raises a how-to | Ask how to carry out today's move. The brief gives a specific next step and a check for completion, or explains what needs verification before it can give an instruction. |
+
 With Raj's approval, observe one real founder session in each surface before enabling any scheduled routine. Ask the founder to work from their actual material and avoid coaching through confusing steps. With their permission, record de-identified observations only.
 
 | When | Capture |
