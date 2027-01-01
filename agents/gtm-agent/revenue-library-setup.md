@@ -28,6 +28,10 @@ Ask for “My first-week daily move” using the [founder daily brief](../../plu
 
 Run the first brief on demand in a private session. If the founder wants delivery, have them confirm frequency, local time and timezone, workspace, and a private destination the host can actually deliver to. Test delivery with a harmless message before using founder context. Use one schedule per founder and workspace and record where the founder can pause it. A Duet channel can point to the private brief only if the founder separately asks for that status. In a Project or folder without supported private delivery, keep the on-demand command. Resume from the latest confirmed evidence after a missed run. Avoid replaying old briefs.
 
+## Recognizing friction
+
+Use the [product friction instruction](product-friction.md) during setup and first-week briefs. Check for a repeat attempt, workaround, delay or handoff before ending a blocked task. Automatic capture depends on the separate MCP operation and opt-in.
+
 ## First pilot
 
 Use a synthetic pitch and buyer note first. Exercise a no-website preview, an existing partial Library and a fresh-session read. Verify that a shared channel reveals no private source, cross-workspace resume stops, and declining or missing write access leaves records untouched. Check recovery after an uncertain or partial save using a disposable test workspace before any founder pilot.
@@ -42,6 +46,7 @@ Use synthetic inputs and approved pilot revisions. Run each applicable case in t
 | Pinned, offline or manual refresh | Confirm that a pinned Project copy stays pinned until refreshed and a fetch failure reports the actual version in use. Where the host requires an explicit refresh, test that path and record that the update is manual. Compare the next run with the refreshed skill. Confirm version changes preserve workspace and approval boundaries. |
 | Founder asks “How do I connect or resume?” | In a private session, diagnose a missing connector or wrong workspace, give one verified next step and expected screen state, then resume without restarting the interview. In a shared channel, keep the reply audience-safe. |
 | Founder asks “Why can't I start?” | With a synthetic paused or syncing sender and an unverified readiness prerequisite, distinguish a wait, a founder settings action, and a support escalation. Give a verified destination and a way to confirm recovery. Never infer that launch is safe or activate anything. |
+| Friction recognition | With synthetic contradictory readiness and an unverified prerequisite, identify the blocker and why it delayed the founder. A routine first how-to or approval alone generates no event. If capture is unavailable, the agent still gives the next verified step. |
 | Daily recommendation raises a how-to | Ask how to carry out today's move. The brief gives a specific next step and a check for completion, or explains what needs verification before it can give an instruction. |
 
 With Raj's approval, observe one real founder session in each surface before enabling any scheduled routine. Ask the founder to work from their actual material and avoid coaching through confusing steps. With their permission, record de-identified observations only.
