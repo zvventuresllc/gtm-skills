@@ -14,6 +14,7 @@ GTM system skills for Claude, packaged as a plugin marketplace.
 | | `warm-intro-finder`: ranks a target list by who on the team can introduce you; optionally creates intro-request tasks | Hivekind connector with LinkedIn synced |
 | | `event-follow-up`: imports or finds an event, grades the roster, promotes and discovers contacts, tags accounts and creates follow-up tasks | Hivekind connector |
 | | `launch-outbound-campaign`: builds the audience, launches the campaign shell, generates sample drafts and checks sendability; asks before any send | Hivekind connector |
+| `hivekind` | `coach-me`: check current MCP capabilities and recommend one workflow for the founder’s immediate goal | Hivekind connector for live discovery and workspace evidence |
 
 ## Install
 
