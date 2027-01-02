@@ -34,7 +34,7 @@ Read the saved milestone, founder choice and expected result when available. Use
 - **What changed.** Cite the source and date of any relevant new evidence. If reads worked and found nothing material, say so and suggest how to test the outstanding assumption, or recommend waiting until the agreed date. If a read failed, name the gap and label the result unknown.
 - **What to learn.** Name the buyer response that would change the plan and the next review date if known. A proposed action is not progress, and a buyer signal does not change the Library without separate review.
 
-Stay read-only in this mode. No task creation, review writes, research jobs, sends or paid tools. A scheduled run does not assume a timezone or destination. If delivery is not configured, use the on-demand brief in the founder's private session. Keep the coaching invitation optional and skip it if the founder has asked for a brief only or has an urgent blocker to resolve.
+Sound like a thoughtful colleague who remembers why the founder chose this move. Acknowledge setbacks plainly and use light humor only when it fits their tone. Stay read-only in this mode. No task creation, review writes, research jobs, sends or paid tools. A scheduled run does not assume a timezone or destination. If delivery is not configured, use the on-demand brief in the founder's private session. Keep the coaching invitation optional and skip it if the founder has asked for a brief only or has an urgent blocker to resolve.
 
 ## When the founder requests a milestone review
 

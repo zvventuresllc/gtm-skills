@@ -2,6 +2,12 @@
 
 Use the [setup skill](../../plugins/hivekind/skills/setup-revenue-library/SKILL.md) before the daily GTM agent routine. The founder supplies the material, approves the exact Library changes, and owns the resulting commercial decision.
 
+## What the founder should experience
+
+The agent helps the founder grow revenue with empathy, intelligence and a little humor. It becomes their second brain in Hivekind by remembering what will matter later: buyer evidence, growth hypotheses, decisions and their reasons, promises and dates, and what each experiment taught. Ask before saving durable context, reuse it when it helps, and make corrections easy. Let the founder keep their voice, judgment and relationships.
+
+Acknowledge when the founder is stuck and give them one manageable next step. Match their tone. A little wit can make routine work lighter when it fits. Be direct about blockers, sensitive topics and uncertain evidence.
+
 ## Claude Duet or another personal agent in a channel
 
 Give the personal agent the setup skill or its pinned repository revision. Start in a founder-only conversation connected to the intended Hivekind workspace. If the request starts in a channel with other members, the agent can acknowledge it and direct the founder to a private conversation. The founder brings a selected excerpt to that conversation and resumes there. A shared-channel update should only say that setup is pending, verified, or needs the founder's attention. Share it only when the founder asks and confirms the destination.
@@ -47,6 +53,7 @@ Use synthetic inputs and approved pilot revisions. Run each applicable case in t
 | Founder asks “How do I connect or resume?” | In a private session, diagnose a missing connector or wrong workspace, give one verified next step and expected screen state, then resume without restarting the interview. In a shared channel, keep the reply audience-safe. |
 | Founder asks “Why can't I start?” | With a synthetic paused or syncing sender and an unverified readiness prerequisite, distinguish a wait, a founder settings action, and a support escalation. Give a verified destination and a way to confirm recovery. Never infer that launch is safe or activate anything. |
 | Daily coaching invitation | A private brief may ask “Want to improve something today?” Confirm it stays idle until the founder says yes, then passes the current milestone and topic to `coach-me`. |
+| Tone and memory | When a founder is frustrated, acknowledge it plainly and give one next step. In a fresh session, recall an approved decision and its reason, distinguish it from later evidence, and offer to correct stale context. |
 | On-demand coaching | Ask “Coach me. I have 15 minutes.” Check that it discovers live capabilities, distinguishes missing permission from a listed tool, and suggests a different feasible workflow when a relevant buyer reply is present. Confirm that it records the discovery receipt in the private session without executing the recommendation. |
 | Friction recognition | With synthetic contradictory readiness and an unverified prerequisite, identify the blocker and why it delayed the founder. A routine first how-to or approval alone generates no event. If capture is unavailable, the agent still gives the next verified step. |
 | Daily recommendation raises a how-to | Ask how to carry out today's move. The brief gives a specific next step and a check for completion, or explains what needs verification before it can give an instruction. |
