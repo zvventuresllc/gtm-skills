@@ -27,14 +27,14 @@ Lead with the confirmed milestone, verified progress in its original units and t
 
 Use this mode when the founder requests a first-week daily move or explicitly configures that mode after Revenue Library setup. Follow the approved workspace, recipient and delivery rules in the pilot guide. If the context is shared or the workspace cannot be verified, stop before reading workspace-specific context and route the founder to a private session. This check also applies before Setup and the Home read above.
 
-Read the saved milestone, founder choice and expected result when available. Use the minimum permitted reads needed to check for a new buyer reply, decision due, or fresh account evidence relevant to that choice. When the initial choice is missing, use only a founder-provided recap in the private session and label it as such. Return one next move, then end the brief.
+Read the saved milestone, founder choice and expected result when available. Use the minimum permitted reads needed to check for a new buyer reply, decision due, or fresh account evidence relevant to that choice. When the initial choice is missing, use only a founder-provided recap in the private session and label it as such. Return one next move. Optionally close with “Want to improve something today?” If the founder says yes, use the `coach-me` skill in their private session and carry over the current milestone and topic. Let the founder name a different topic. The question itself authorizes no tool execution.
 
 - **Do today.** Give one concrete action the founder can take and why it matters now. Include a short question or draft follow-up when useful. Keep drafts in the private brief.
 - **How to do it, if asked.** Give the first verified step and what the founder should see when it works. If the action is blocked, distinguish a founder decision, a setup step, a wait and an issue for support. Never guess at a control or continue a blocked action.
 - **What changed.** Cite the source and date of any relevant new evidence. If reads worked and found nothing material, say so and suggest how to test the outstanding assumption, or recommend waiting until the agreed date. If a read failed, name the gap and label the result unknown.
 - **What to learn.** Name the buyer response that would change the plan and the next review date if known. A proposed action is not progress, and a buyer signal does not change the Library without separate review.
 
-Stay read-only in this mode. No task creation, review writes, research jobs, sends or paid tools. A scheduled run does not assume a timezone or destination. If delivery is not configured, use the on-demand brief in the founder's private session.
+Stay read-only in this mode. No task creation, review writes, research jobs, sends or paid tools. A scheduled run does not assume a timezone or destination. If delivery is not configured, use the on-demand brief in the founder's private session. Keep the coaching invitation optional and skip it if the founder has asked for a brief only or has an urgent blocker to resolve.
 
 ## When the founder requests a milestone review
 
